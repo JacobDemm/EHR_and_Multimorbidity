@@ -78,7 +78,7 @@ DATA_DIR = Path("data")
 
 ## Running the notebook
 
-Open `DSCI6670_multimorbidity.ipynb` in Jupyter or VS Code and run all cells in order. Two flags in the config cells control speed:
+Open `DSCI6670_Final_Project_Code.ipynb` in Jupyter or VS Code and run all cells in order. Two flags in the config cells control speed:
 
 | Flag | Default | What it does |
 |---|---|---|
