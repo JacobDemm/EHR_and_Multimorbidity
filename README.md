@@ -12,7 +12,7 @@ This project asks which category of electronic health record (EHR) information (
 
 ```
 .
-├── DSCI6670_multimorbidity.ipynb   # the full pipeline (rename to match your file)
+├── DSCI6670_Final_Project_Code.ipynb   # the full pipeline (rename to match your file)
 ├── README.md
 ├── requirements.txt
 ├── data/                           # OMOP CSVs go here (NOT committed)
